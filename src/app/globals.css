@@ -1,0 +1,116 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-serif: var(--font-newsreader), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-inter), system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  --paper: #faf7f3;
+  --paper-elevated: #ffffff;
+  --blush: #f6e8e4;
+  --blush-border: #e5c4bc;
+  --coral: #d85d4e;
+  --coral-deep: #b84234;
+  --slate-ink: #1b2024;
+  --slate-muted: #526069;
+  --slate-badge: #3d4e59;
+  --emerald: #1f7657;
+  --emerald-soft: #e8f5ef;
+  --amber-soft: #fdf3df;
+  --amber-ink: #945d0c;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--paper);
+  color: var(--slate-ink);
+}
+
+body {
+  background-color: var(--paper);
+  color: var(--slate-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Signature BJGP striped hatch bar */
+.bjgp-stripe {
+  height: 8px;
+  width: 100%;
+  background-image: repeating-linear-gradient(
+    to right,
+    #d85d4e 0px,
+    #d85d4e 2.5px,
+    transparent 2.5px,
+    transparent 6.5px
+  );
+}
+
+/* Interactive highlight marks in the annotated editorial */
+.marginalia-mark {
+  cursor: pointer;
+  border-radius: 3px;
+  padding: 1px 2px;
+  transition: background-color 180ms ease, box-shadow 180ms ease, color 180ms ease;
+  text-decoration: underline;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 3px;
+}
+
+.marginalia-mark[data-category="evidence"] {
+  background-color: rgba(216, 93, 78, 0.12);
+  text-decoration-color: rgba(216, 93, 78, 0.65);
+}
+
+.marginalia-mark[data-category="philosophy"] {
+  background-color: rgba(61, 78, 89, 0.11);
+  text-decoration-color: rgba(61, 78, 89, 0.6);
+}
+
+.marginalia-mark[data-category="policy"] {
+  background-color: rgba(180, 114, 18, 0.13);
+  text-decoration-color: rgba(180, 114, 18, 0.65);
+}
+
+.marginalia-mark:hover {
+  background-color: rgba(216, 93, 78, 0.24);
+}
+
+.marginalia-mark[data-active="true"] {
+  background-color: #d85d4e;
+  color: #ffffff;
+  text-decoration-color: transparent;
+  box-shadow: 0 2px 10px rgba(216, 93, 78, 0.32);
+}
+
+.marginalia-mark[data-active="true"] .mark-badge {
+  background-color: #ffffff;
+  color: #d85d4e;
+}
+
+.mark-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  font-weight: 700;
+  line-height: 1;
+  width: 1.15rem;
+  height: 1.15rem;
+  border-radius: 9999px;
+  margin-left: 3px;
+  margin-right: 1px;
+  vertical-align: super;
+  background-color: #d85d4e;
+  color: #ffffff;
+  transition: background-color 180ms ease, color 180ms ease;
+}
+
+/* Subtle paper grain backdrop */
+.paper-grid {
+  background-image: radial-gradient(rgba(61, 78, 89, 0.06) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
