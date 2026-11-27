@@ -65,30 +65,30 @@ export const REFERENCES: ReferenceItem[] = [
   {
     id: 4,
     citation:
-      "Vectara. Hallucination Evaluation Model (HHEM) Leaderboard, 2023–2026. Grounded summarization faithfulness tracking.",
+      "Vectara. Hallucination Evaluation Model (HHEM) Leaderboard (industry benchmark repository, 2023–2026; dataset revised 2025).",
     url: "https://github.com/vectara/hallucination-leaderboard",
-    tag: "Hallucination Trend",
+    tag: "HHEM Benchmark",
   },
   {
     id: 5,
     citation:
       "Wada A, Tanaka Y, Nishizawa M, et al. Retrieval-augmented generation elevates local LLM quality in radiology contrast media consultation. npj Digit Med 2025.",
     url: "https://doi.org/10.1038/s41746-025-01802-z",
-    tag: "Clinical RAG",
+    tag: "Radiology RAG",
   },
   {
     id: 6,
     citation:
-      "AI Policy Perspectives. Hallucinations, factuality, and calibrated abstention in frontier AI evaluations, 2025–2026.",
-    url: "https://aipolicyperspectives.com",
-    tag: "AI Policy",
+      "Kalai AT, Nachum O, Vempala SS, Zhang E. Why language models hallucinate. arXiv preprint 2025; arXiv:2509.04664.",
+    url: "https://arxiv.org/abs/2509.04664",
+    tag: "Calibrated Abstention",
   },
   {
     id: 7,
     citation:
-      "Kosmyna N, Hauptmann E, Tong Yuan Y, et al. Your brain on ChatGPT: accumulation of cognitive debt when using an AI assistant for essay writing task. arXiv Preprint 2025 (un-peer-reviewed; n=54, n=18 crossover).",
+      "Kosmyna N, Hauptmann E, Tong Yuan Y, et al. Your brain on ChatGPT: accumulation of cognitive debt when using an AI assistant for essay writing task. arXiv preprint 2025 (un-peer-reviewed; n=54, n=18 crossover).",
     url: "https://arxiv.org/abs/2506.08872",
-    tag: "Preprint Critique",
+    tag: "EEG Preprint",
   },
   {
     id: 8,
@@ -130,21 +130,105 @@ export const REFERENCES: ReferenceItem[] = [
     citation:
       "Liang W, Yuksekgonul M, Mao Y, Wu E, Zou J. GPT detectors are biased against non-native English writers. Patterns 2023; 4(7): 100779.",
     url: "https://doi.org/10.1016/j.patter.2023.100779",
-    tag: "Detector Bias",
+    tag: "2023 Detector Bias",
   },
   {
     id: 14,
     citation:
       "Olson KD, Meeker D, Troup M, et al. Use of ambient AI scribes to reduce administrative burden and professional burnout. JAMA Netw Open 2025; 8(10): e2534976.",
     url: "https://doi.org/10.1001/jamanetworkopen.2025.34976",
-    tag: "Clinical Burnout",
+    tag: "Ambient Scribes QI",
   },
   {
     id: 15,
     citation:
-      "King G, Worthington S. AI article reviews dominate human peer reviews at their best: evidence and policy choices. Harvard University IQSS Working Paper, Oct 2026.",
-    url: "https://gking.harvard.edu",
-    tag: "Harvard Peer Review",
+      "King G, Worthington S. AI article reviews dominate human peer reviews at their best: evidence and policy choices. Harvard University IQSS working paper, Oct 2026.",
+    url: "https://gking.harvard.edu/peerless/",
+    tag: "Harvard Working Paper",
+  },
+  {
+    id: 16,
+    citation:
+      "Weber-Wulff D, Anohina-Naumeca A, Bjelobaba S, et al. Testing of detection tools for AI-generated text. Int J Educ Integr 2023; 19: 26.",
+    url: "https://doi.org/10.1007/s40979-023-00146-z",
+    tag: "2023 Detector Audit",
+  },
+  {
+    id: 17,
+    citation:
+      "Perkins M, Roe J, Vu BH, et al. Simple techniques to bypass GenAI text detectors: implications for inclusive education. Int J Educ Technol High Educ 2024; 21: 53.",
+    url: "https://doi.org/10.1186/s41239-024-00487-w",
+    tag: "Detector Bypass",
+  },
+  {
+    id: 18,
+    citation:
+      "Shumailov I, Shumaylov Z, Zhao Y, et al. AI models collapse when trained on recursively generated data. Nature 2024; 631: 755–759.",
+    url: "https://doi.org/10.1038/s41586-024-07566-y",
+    tag: "Model Collapse",
+  },
+  {
+    id: 19,
+    citation:
+      "Swanson DR. Undiscovered public knowledge. Libr Q 1986; 56(2): 103–118.",
+    url: "https://doi.org/10.1086/601720",
+    tag: "Knowledge Synthesis",
+  },
+  {
+    id: 20,
+    citation:
+      "Delacroix S. The hidden costs of ‘helpful’ AI. Nature 2026; 652(8108): 9.",
+    url: "https://doi.org/10.1038/d41586-026-00966-2",
+    tag: "Goal Erosion",
+  },
+  {
+    id: 21,
+    citation:
+      "Fan Y, Tang L, Le H, et al. Beware of metacognitive laziness: effects of generative artificial intelligence on learning motivation, processes, and performance. Br J Educ Technol 2025; 56(2): 489–530.",
+    url: "https://doi.org/10.1111/bjet.13544",
+    tag: "Metacognitive Laziness",
+  },
+  {
+    id: 22,
+    citation:
+      "Van Vlasselaer M, Van Droogenbroeck F, Spruyt B. Who wrote this? Evaluating the reliability of AI detection tools in higher education. Int J Educ Integr 2026; 22: 16.",
+    url: "https://doi.org/10.1007/s40979-026-00226-w",
+    tag: "2026 Detector Audit",
+  },
+  {
+    id: 23,
+    citation:
+      "British Dyslexia Association. What is dyslexia? (Estimating ~10% UK prevalence).",
+    url: "https://www.bdadyslexia.org.uk/dyslexia/about-dyslexia/what-is-dyslexia",
+    tag: "UK Dyslexia Data",
+  },
+  {
+    id: 24,
+    citation:
+      "Templeton A, Conerly T, Marcus J, et al. Scaling monosemanticity: extracting interpretable features from Claude 3 Sonnet. Anthropic Transformer Circuits Thread, May 2024.",
+    url: "https://transformer-circuits.pub/2024/scaling-monosemanticity/",
+    tag: "Interpretability",
+  },
+  {
+    id: 25,
+    citation:
+      "Sun D, Gao W, Hu H, Zhou S. Why 90% of clinical drug development fails and how to improve it? Acta Pharm Sin B 2022.",
+    url: "https://doi.org/10.1016/j.apsb.2022.02.002",
+    tag: "Drug Attrition",
+  },
+  {
+    id: 26,
+    citation:
+      "DiMasi JA, Grabowski HG, Hansen RW. Innovation in the pharmaceutical industry: new estimates of R&D costs. J Health Econ 2016; 47: 20–33.",
+    url: "https://doi.org/10.1016/j.jhealeco.2016.01.012",
+    tag: "R&D Cost",
+  },
+  {
+    id: 27,
+    citation:
+      "US Food and Drug Administration & European Medicines Agency. Guiding Principles of Good AI Practice in Drug Development. Jan 2026.",
+    url: "https://www.ema.europa.eu/en/guiding-principles-good-ai-practice-drug-development",
+    tag: "FDA/EMA 2026",
   },
 ];
 
@@ -160,18 +244,18 @@ export const MARGINALIA_NOTES: Record<string, MarginaliaNote> = {
     counterHeadline: "Medicine validates by empirical output, not internal transparency",
     counterPoints: [
       "We do not know the complete mechanism of action of lithium, paracetamol, or general anaesthetics—nor how a human brain turns clinical intuition into English sentences. Yet medicine trusts validated outputs, not mechanistic transparency.",
-      "Engineers do understand transformer architecture, scaling laws, and training objectives, and mechanistic interpretability has mapped millions of internal conceptual features.",
-      "Demanding full weight-level interpretability from a drafting tool while trusting an infinitely more opaque human cortex is a textbook double standard.",
+      "Engineers do understand transformer architecture, scaling laws, and training objectives, and mechanistic interpretability has extracted millions of human-interpretable features (up to 34 million sparse-autoencoder latents in Claude 3 Sonnet; Templeton et al. 2024)—even though full circuit-level understanding remains incomplete.",
+      "Demanding full weight-level interpretability from a drafting tool while trusting a far more opaque human cortex is a textbook double standard.",
     ],
     steelmanHeadline: "Why opacity still matters in high-stakes settings",
     steelmanBody:
-      "Unlike deterministic code, neural networks with hundreds of billions of parameters can fail unpredictably out-of-distribution—which genuinely justifies output verification and clinical guardrails, though not a blanket prose ban.",
+      "Unlike deterministic code, neural networks with hundreds of billions of parameters can fail unpredictably out-of-distribution—which genuinely justifies output verification and clinical guardrails, though not a prose-origin ban.",
     keyStat: {
-      value: "0%",
-      label: "Clinicians who can trace synaptic firing behind a paragraph they wrote",
-      source: "Epistemic Parity Principle",
+      value: "34M",
+      label: "Sparse-autoencoder conceptual features extracted from a production LLM (incomplete, but far from total ignorance)",
+      source: "Templeton et al., Anthropic 2024",
     },
-    refIds: [2],
+    refIds: [2, 24],
   },
   "claim-2": {
     id: "claim-2",
@@ -183,7 +267,7 @@ export const MARGINALIA_NOTES: Record<string, MarginaliaNote> = {
       "AI is not intelligent; it is just fast and stupendously well informed... it has no understanding in a proper sense",
     counterHeadline: "You don't need Cartesian 'understanding' to render clear prose",
     counterPoints: [
-      "Defining 'intelligence' and 'understanding in a proper sense' so that whatever machines achieve stops counting is the classic AI Effect—a semantic game with zero practical relevance to patients.",
+      "Defining 'intelligence' and 'understanding in a proper sense' so that whatever machines achieve stops counting is the classic AI Effect—a semantic debate with little practical bearing on patients.",
       "Neither R, SPSS, a PCR thermal cycler, nor a spellchecker 'understands' science. We do not force GPs to compute Cox proportional hazards by hand to prove authentic understanding.",
       "What matters in scientific communication is functional fidelity: Is the claim accurate? Is the evidence reproducible? Is the prose clear to clinicians and patients?",
     ],
@@ -192,7 +276,7 @@ export const MARGINALIA_NOTES: Record<string, MarginaliaNote> = {
       "Statistical pattern matching without embodied clinical experience can still miss subtle bedside context or produce fluent nonsense when fed flawed premises—which is why humans must own study design and final verification.",
     keyStat: {
       value: "+18%",
-      label: "Blind-evaluated writing quality boost in Science RCT (n=453)",
+      label: "Blind-evaluated writing quality boost in 20–30 min professional tasks (n=453)",
       source: "Noy & Zhang, Science 2023",
     },
     refIds: [2, 8],
@@ -200,25 +284,25 @@ export const MARGINALIA_NOTES: Record<string, MarginaliaNote> = {
   "claim-3": {
     id: "claim-3",
     number: 3,
-    shortTitle: "Fighting the Last War on Hallucinations",
+    shortTitle: "Benchmarks, Field Reality & Verification",
     category: "evidence",
-    verdict: "Static Snapshot Fallacy",
+    verdict: "Workflow Conflation",
     excerpt:
       "LLMs themselves may make up data or references to please the user — to ‘hallucinate’. Bartlett compares LLMs to ‘a brilliant but profoundly unreliable intern...’",
-    counterHeadline: "The intern analogy proves we need verification—and error rates are plummeting",
+    counterHeadline: "The intern analogy argues for supervision—and benchmarks ≠ unverified author behaviour",
     counterPoints: [
-      "Nobody lets an unchecked intern publish autonomously. In medicine, you let juniors draft, then the senior verifies and signs. The analogy argues for supervision, not prohibition.",
-      "Grounded RAG hallucination rates on the Vectara leaderboard fell from 10–20% in late 2023 to 1.8–4.5% by late 2026. Tool-grounded SimpleQA accuracy exceeds 93%, and clinical RAG achieved 0% hallucination across 100 complex radiology cases (Wada et al., npj Digit Med 2025).",
-      "Policy evaluations (AI Policy Perspectives, 2025–2026) highlight rapid gains from calibrated abstention ('I don't know' training) and runtime verification. Even BJGP itself now uses AI to verify every reference list—and found zero fabricated citations in its own archive.",
-      "On a ~12–18 month error-halving trajectory paired with deterministic DOI verification, reliability is converging toward 99.9%+. Banning AI drafting for 2023 flaws is fighting the last war.",
+      "Nobody lets an unchecked intern publish autonomously. In medicine, juniors draft and seniors verify and sign. Bartlett’s intern analogy argues for verification workflows, not banning drafting assistance.",
+      "Best-in-class grounded summarisation rates now sit around ~1–3% on Vectara’s HHEM leaderboard—though progress is not monotonic (some reasoning models regressed, e.g. DeepSeek-R1 at 14.3% vs V3 at 3.9%, and Vectara updated its dataset in 2025). In radiology, adding RAG to a local Llama 3.2-11B dropped hallucinations from 8% to 0/100 synthetic contrast-media vignettes (95% upper CI ~3%; Wada et al. 2025).",
+      "Kalai et al. (2025, arXiv:2509.04664) show hallucinations persist largely because evaluations reward guessing over calibrated abstention ('I don't know'). Yet benchmarks do not equal deployed author behaviour: Topaz et al. (Lancet 2026) found fabricated citations surging >12-fold in the wild, coinciding with mass LLM adoption.",
+      "The solution to unverified citations is deterministic verification at submission—not banning prose assistance. Notably, an internal BJGP audit of papers published since January 2025 using AI reference-checking found zero fabricated citations, showing such audits are feasible at scale.",
     ],
-    steelmanHeadline: "Citation contamination is genuinely rising in the wild",
+    steelmanHeadline: "Real-world citation contamination is genuinely rising",
     steelmanBody:
-      "Topaz et al. (Lancet, May 2026) audited 2.5 million biomedical papers and found fabricated references jumped >12-fold from 4.0 to 56.9 per 10,000 papers (1 in 277 papers). Automated submission reference-checks are essential.",
+      "Topaz et al. (Lancet, May 2026) audited ~2.5 million biomedical papers and found fabricated references rose >12-fold from 4.0 to 56.9 per 10,000 papers, with affected papers reaching roughly 1 in 277 by early 2026 (up from 1 in 2,828 in 2023). Even a 2% claim-error rate across ~100 claims per paper means 2 errors if unchecked—so human and automated verification are non-negotiable.",
     keyStat: {
-      value: "15% → 1.8%",
-      label: "Drop in grounded RAG hallucination rates (2023 → late 2026)",
-      source: "Vectara HHEM & Wada et al. 2025",
+      value: "~1–3%",
+      label: "Best-in-class grounded summarisation hallucination rate (non-monotonic; reasoning models regressed)",
+      source: "Vectara HHEM Leaderboard (2025–2026)",
     },
     refIds: [1, 3, 4, 5, 6],
   },
@@ -227,21 +311,21 @@ export const MARGINALIA_NOTES: Record<string, MarginaliaNote> = {
     number: 4,
     shortTitle: "What the Nature Survey Actually Showed",
     category: "evidence",
-    verdict: "Cherry-Picked Framing",
+    verdict: "Selective Framing",
     excerpt:
       "According to a survey in Nature, there is an 8% self-reported use of AI in writing academic papers, about half of which is declared, and this use is rising rapidly.",
-    counterHeadline: "90% of researchers endorse disclosed AI editing—and bans destroy transparency",
+    counterHeadline: "Researchers are genuinely split—strongly backing AI editing, while >60% oppose AI-drafted peer review",
     counterPoints: [
-      "Misselbrook cites Kwon's May 2025 Nature survey (n > 5,000 researchers) to sound an alarm, while omitting its headline finding: 90% of researchers consider AI editing appropriate (with or without disclosure), 91% accept AI translation, and 65% accept AI-drafted first drafts.",
-      "Why is roughly half of current AI use undeclared? Because punitive bans and stigma—exactly like BJGP's new AI-detector policing—incentivize hiding tool use or running prose through paraphrasers.",
-      "Clear, non-punitive disclosure norms create transparency; prohibition drives honest scientists underground.",
+      "Misselbrook cites Kwon’s May 2025 Nature survey (n > 5,000 researchers) to highlight undeclared use. The same survey also found ~90% of researchers consider AI editing acceptable (split on whether disclosure is required), 91% accept AI translation, and ~65% accept AI-assisted first drafts under certain conditions.",
+      "To be equally candid, Nature’s own headline was 'researchers are split': over 60% of respondents opposed using AI to draft peer-review reports, reflecting real anxieties about accountability and confidentiality.",
+      "Punitive prose bans and stigma across academia incentivize hiding tool use or paraphrasing around detectors; clear, non-punitive disclosure norms are far more likely to raise honest reporting than prohibition.",
     ],
     steelmanHeadline: "Undeclared automation erodes auditability",
     steelmanBody:
-      "Knowing how a manuscript was produced genuinely helps editors and readers assess potential biases or workflow errors. Full transparency is the right norm—which makes punitive bans counterproductive.",
+      "Knowing how a manuscript was produced genuinely helps editors and readers assess potential biases or workflow errors. Full transparency is the right norm—which makes non-punitive disclosure stronger than prose bans.",
     keyStat: {
-      value: "90% / 65%",
-      label: "Scientists endorsing AI editing / AI first drafts in Nature survey",
+      value: "90% / >60%",
+      label: "Researchers accepting AI editing (~90%) vs. opposing AI-drafted peer review (>60%)",
       source: "Kwon, Nature 2025 (n > 5,000)",
     },
     refIds: [9],
@@ -249,50 +333,51 @@ export const MARGINALIA_NOTES: Record<string, MarginaliaNote> = {
   "claim-5": {
     id: "claim-5",
     number: 5,
-    shortTitle: "Speechwriters, Medical Writers & Equity",
+    shortTitle: "Medical Writers, Equity & Detector Limits",
     category: "policy",
     verdict: "False Equivalence",
     excerpt:
       "Firstly, I wouldn’t ask an assistant to write a paper for me and then have it published as my own. Or I wouldn’t have a brief and passing involvement with a paper and then claim joint authorship. This is academic misconduct.",
-    counterHeadline: "Accountability attaches to the signatory—not who pressed the keys",
+    counterHeadline: "Accountability attaches to the signatory—and medical journals already permit disclosed writers",
     counterPoints: [
-      "Prime Ministers have speechwriters, judges have clerks, and clinical trialists across The Lancet, NEJM, and BMJ routinely use acknowledged professional medical writers under ICMJE rules. Nobody calls it fraud because the human signatory takes full accountability for every word.",
-      "Using an LLM to turn your own study design, clinical data, and statistical tables into clear prose is the opposite of gift authorship—and democratizes medical writing for teams without pharma budgets.",
-      "Enforcing 'write your own English prose' with AI detectors entrenches brutal global inequity: non-native English speakers spend ~50% longer writing papers and face 2.5× more language rejections (Amano et al., PLOS Biol 2023), while GPT detectors falsely flag 61.2% of their human English as AI (Liang et al., Patterns 2023).",
+      "Unlike political speechwriting, scholarly authorship carries strict truth-claim norms—and ICMJE accepts professional medical writers only when disclosed and accountable under Good Publication Practice, rules tightened after ghostwriting scandals (e.g. Vioxx, HRT). That raises a direct test: would the BJGP accept a manuscript drafted by an acknowledged human medical writer? If yes, what principled line excludes openly disclosed, human-verified AI drafting?",
+      "Using an LLM to turn your own study design, clinical data, and statistical tables into clear prose is the opposite of gift authorship—and democratizes writing support for frontline teams without pharma budgets.",
+      "As Lawson himself notes, LLMs may help 'voices who are unfamiliar and less confident'. In Amano et al. (PLOS Biol 2023; 908 environmental scientists), lower-proficiency non-native English speakers took up to 51% longer to write papers and faced up to 2.5× more language-related rejections. Similarly, ~10% of the UK population live with dyslexia (British Dyslexia Association), which can qualify as a disability under the UK Equality Act 2010.",
+      "2023-era GPT detectors falsely flagged 61.2% of TOEFL essays as AI (Liang et al. 2023) and collapsed under paraphrasing (Perkins et al. 2024: 39.5% → 17.4%). Newer tools like Pangram report 0/91 false positives on Liang’s TOEFL set and outperformed older tools in Van Vlasselaer et al. (2026)—yet that 2026 study still warned algorithmic scores must never serve as standalone proof, and no independent audit has validated false-positive rates on edited or AI-translated non-native medical manuscripts.",
     ],
     steelmanHeadline: "Authorship must remain tied to real intellectual ownership",
     steelmanBody:
-      "Slapping your name onto an unexamined, prompt-generated opinion piece with zero intellectual sweat really is misconduct. The fix is enforcing accountability and verifiable contribution, not banning drafting assistance.",
+      "Slapping your name onto an unexamined, prompt-generated opinion piece with zero intellectual sweat really is misconduct. The fix is enforcing accountability and verifiable contribution, not banning disclosed drafting assistance.",
     keyStat: {
-      value: "61.2%",
-      label: "Human non-native English essays falsely flagged by AI detectors (vs 5.2% native)",
-      source: "Liang et al., Patterns 2023",
+      value: "Up to 2.5×",
+      label: "More language-related rejections for lower-proficiency non-native English researchers",
+      source: "Amano et al., PLOS Biol 2023 (n=908)",
     },
-    refIds: [12, 13],
+    refIds: [1, 12, 13, 16, 17, 22, 23],
   },
   "claim-6": {
     id: "claim-6",
     number: 6,
-    shortTitle: "Weak Preprint vs. Randomized Evidence",
+    shortTitle: "Delacroix’s Goal Erosion & Cognitive Evidence",
     category: "evidence",
-    verdict: "Weak Citation / Socrates Fallacy",
+    verdict: "Right Worry, Wrong Target",
     excerpt:
-      "an entire profession might gradually lose its capacity to question and redefine its goals... This has been termed ‘metacognitive laziness’.",
-    counterHeadline: "Citing an 18-person un-peer-reviewed preprint while ignoring Science RCTs",
+      "an entire profession might gradually lose its capacity to question and redefine its goals, because AI systems embed assumptions about what those goals are.’ This has been termed ‘metacognitive laziness’.",
+    counterHeadline: "Delacroix’s goal-erosion warning is serious—and a prose ban leaves it completely untouched",
     counterPoints: [
-      "In an editorial defending rigorous peer-reviewed publishing, Misselbrook rests 'metacognitive laziness' on Kosmyna et al. (2025)—an un-peer-reviewed arXiv preprint of just 54 participants that dropped to only 18 people in its critical crossover arm, heavily criticized by neuroscientists for underpowered EEG reverse inference.",
-      "Meanwhile, Noy & Zhang's 453-person randomized trial in Science (2023) found generative AI cut writing time by 40%, boosted blind-rated quality by 18%, narrowed skill gaps, and shifted human time AWAY from rough drafting and TOWARD higher-order idea generation and editing.",
-      "Socrates warned in Phaedrus that writing itself would ruin human memory. Offloading prose mechanics frees finite clinician bandwidth for harder thinking—like bedside judgment and trial design.",
+      "Sylvie Delacroix (Nature 2026)—not a preprint—carries Misselbrook’s strongest argument: even 'helpful' AI can quietly narrow how a profession debates its goals and values. And 'metacognitive laziness' has peer-reviewed educational support in Fan et al. (Br J Educ Technol 2025), alongside the smaller un-peer-reviewed Kosmyna et al. (2025) EEG preprint (n=54, n=18 crossover).",
+      "Yet Noy & Zhang’s 453-person Science RCT (2023) on 20–30-minute professional writing tasks found generative AI cut time by 40%, raised blind-rated quality by 18%, and shifted effort toward ideation and editing—though candidly, 33% of treated participants submitted ChatGPT output unedited, confirming passive rubber-stamping is a real behavioural risk.",
+      "Crucially, banning prose generation does NOT solve Delacroix’s goal erosion! Goal framing happens during literature discovery, clinical decision support, and brainstorming—all of which BJGP permits. Meanwhile, Lawson himself allows AI spell-checkers that 'offer editorial input', leaving an unpolicable continuum between permitted assistance and forbidden drafting. Defending professional reflexivity requires training adversarial appraisal and open contestation—not hand-typing boilerplate.",
     ],
-    steelmanHeadline: "Trainee deskilling is a real pedagogical challenge",
+    steelmanHeadline: "Goal erosion and passive offloading are genuinely documented risks",
     steelmanBody:
-      "Automation bias is documented in aviation and diagnostic imaging. Medical education must evolve to train critical appraisal and adversarial scepticism—just as engineering adapted to calculators rather than banning them from journals.",
+      "Both Delacroix (Nature 2026) and Fan et al. (BJET 2025)—and the 33% unedited-submission rate in Noy & Zhang—show that frictionless AI outputs can induce passive acceptance and narrow professional judgment. Medical education and editorial review must actively reward critical interrogation.",
     keyStat: {
-      value: "−40%",
-      label: "Writing time saved while shifting humans to ideation & critical editing",
-      source: "Noy & Zhang, Science 2023 (n=453)",
+      value: "−40% / 33%",
+      label: "Writing time saved in Science RCT (n=453), alongside 33% submitting output unedited",
+      source: "Noy & Zhang, Science 2023; Fan et al., BJET 2025",
     },
-    refIds: [7, 8],
+    refIds: [1, 7, 8, 20, 21],
   },
   "claim-7": {
     id: "claim-7",
@@ -306,15 +391,15 @@ export const MARGINALIA_NOTES: Record<string, MarginaliaNote> = {
     counterPoints: [
       "This attacks a position almost no scientist holds. Advocates of AI-assisted science do not think LLMs are conscious beings with subjective experience.",
       "Consciousness is a prerequisite for moral agency, fiduciary duty, and legal accountability (which is why humans must remain responsible authors). It is NOT a prerequisite for turning verified data into lucid prose.",
-      "Microscopes, MRI scanners, PubMed's neural indexer (MTIX), and statistical packages have zero qualia—yet modern medicine would collapse without them.",
+      "Microscopes, MRI scanners, statistical packages, and NLM’s neural MEDLINE indexer (MTIX, deployed April 2024 to index new citations) have zero qualia—yet modern medicine relies on them daily.",
     ],
     steelmanHeadline: "Human anthropomorphism can distort judgment",
     steelmanBody:
       "Pollak et al. (2026) rightly observe that fluent text triggers human social-cognition instincts. Remembering that LLMs are tools—not sentient colleagues—is healthy hygiene, and completely compatible with using them to write better.",
     keyStat: {
-      value: "40M+",
-      label: "PubMed citations now indexed via NLM's non-conscious neural model (MTIX)",
-      source: "US National Library of Medicine, 2024–2026",
+      value: "2022 / 2024",
+      label: "All new MEDLINE citations auto-indexed since 2022 (MTIX neural model since April 2024)",
+      source: "US National Library of Medicine",
     },
     refIds: [2],
   },
@@ -329,16 +414,16 @@ export const MARGINALIA_NOTES: Record<string, MarginaliaNote> = {
     counterHeadline: "Communities of practice use tools—humans supply the values and goals",
     counterPoints: [
       "Using an LLM does not induct it into the Royal College of General Practitioners. Stethoscopes, electronic health records, and randomized trial registries have no 'values' either; the human medical community defines the clinical goals and judges the evidence.",
-      "Claiming LLMs 'have no goals other than to keep us engaged' caricatures enterprise and scientific models as ad-driven social media bots, ignoring open-weight models and strict precision-tuned research pipelines.",
-      "Working backwards from medicine's actual value—reducing preventable human suffering—demands deploying every safe tool that speeds validated evidence from bench to bedside (currently a 17-year lag) and rescues the ~50% of completed trials that go unpublished.",
+      "Claiming LLMs 'have no goals other than to keep us engaged' caricatures enterprise and scientific models as ad-driven social media bots, ignoring open-weight models and precision-tuned research pipelines.",
+      "Working backwards from medicine’s values—trustworthy, timely, inclusive clinical evidence—argues for deploying safe, verified tools that reduce friction in writing up audits and the ~50% of completed trials that go unpublished, while acknowledging that slow translation (the oft-quoted, contested 17-year lag) has many upstream causes beyond writing.",
     ],
     steelmanHeadline: "Corporate incentives deserve scrutiny",
     steelmanBody:
-      "Commercial models built by a few tech companies can exhibit sycophancy and Western data skews. That is an argument for open-weight models, transparency, and strong clinical governance—not a blanket ban on AI-assisted prose.",
+      "Commercial models built by a few tech companies can exhibit sycophancy and Western data skews. That is an argument for open-weight models, transparency, and strong clinical governance—not a prose-origin restriction.",
     keyStat: {
-      value: "17 yrs / 85%",
-      label: "Average bench-to-bedside lag & estimated avoidable biomedical research waste",
-      source: "Morris et al. 2011; Chalmers & Glasziou, Lancet 2009",
+      value: "~85%",
+      label: "Estimated avoidable biomedical research waste (Chalmers & Glasziou 2009; ~50% of trials unpublished)",
+      source: "Chalmers & Glasziou, Lancet 2009; Morris et al. 2011",
     },
     refIds: [10, 11],
   },
@@ -350,45 +435,46 @@ export const MARGINALIA_NOTES: Record<string, MarginaliaNote> = {
     verdict: "Overgeneralization",
     excerpt:
       "Not to mention that, at least for the moment, LLM written text remains ‘AI generated slop’. We want to hear the authentic voices of our colleagues, not the voices of LLMs. No slop please — we are the BJGP.",
-    counterHeadline: "Slop is a property of laziness, not keyboards—and AI now beats human peer review",
+    counterHeadline: "Slop is a property of laziness, not keyboards—and AI critique rivalled elite human reviews in one study",
     counterPoints: [
-      "Human-written slop plagued medical journals for decades (jargon-choked prose, salami-sliced studies, unreproducible claims). Meanwhile, human-directed AI output routinely outperforms unassisted human prose in blind evaluations.",
-      "Genre matters: an 'authentic personal voice' may suit a reflective essay, but patients do not care about the literary voice of a CONSORT trial's Methods section—they care about accuracy, completeness, and speed.",
-      "Worse, BJGP's companion policy also threatens to strike out AI-assisted peer reviews—right after an October 2026 Harvard study (King & Worthington) found blinded former journal editors preferred AI reviews over 134 paid, hand-picked expert human reviews 87% of the time, with nearly 3× fewer factual errors (5.5% vs. 15.9%).",
+      "Human-written slop plagued medical journals for decades (jargon-choked prose, salami-sliced studies, unreproducible claims). Meanwhile, human-directed AI output can outperform unassisted human prose in blind evaluations.",
+      "Genre matters: an 'authentic personal voice' may suit a reflective essay, but patients do not care about the literary voice of a CONSORT trial’s Methods section—they care about accuracy, completeness, and clarity.",
+      "Journals rightly reject plagiarised or fabricated papers even when individual claims are true, because authorship norms govern honesty and credit. Yet disclosed tool use under an author’s own direction is not copying someone else’s work; rejecting a verified argument solely because an LLM helped draft its sentences falls into a genetic fallacy and cuts against Nullius in verba.",
+      "On peer review, the BJGP expects human-written reviews and reserves the right to return or strike reviews suspected of AI-generated text, though declared AI tool use is permitted. Yet an October 2026 Harvard working paper (King & Worthington) in a quantitative social-science pre-submission service (rapidPeer) found 3 blinded former editors preferred Claude Opus reviews in 26 of 30 paired judgments (87%), while an AI judge (GPT-5.5) scored all 134 paid human reviews across 124 manuscripts and found fewer manuscript-contradicted claims in AI reviews (5.5% vs. 15.9%).",
     ],
     steelmanHeadline: "Unedited one-prompt spam is a real headache for editors",
     steelmanBody:
-      "Journals genuinely saw a 2026 wave of low-effort single-author opinion submissions. The remedy is raising the bar on empirical substance, verifiable data, and automated triage—not dismissing all AI-assisted text as slop.",
+      "Journals genuinely saw a 2026 wave of low-effort single-author opinion submissions—and >60% of researchers in Kwon (2025) oppose AI-drafted peer reviews. The remedy is raising the bar on empirical substance, verifiable data, and disclosed hybrid workflows—not dismissing all AI-assisted text as slop.",
     keyStat: {
-      value: "87% / 3×",
-      label: "Blinded editor preference for AI reviews, with 3× fewer factual errors than paid experts",
-      source: "King & Worthington, Harvard IQSS Oct 2026",
+      value: "26/30 (87%)",
+      label: "Blinded former-editor preference for AI reviews in 10 paired social-science pre-submission reviews",
+      source: "King & Worthington, Harvard IQSS Oct 2026 (working paper)",
     },
-    refIds: [1, 8, 15],
+    refIds: [1, 8, 9, 15],
   },
   "claim-10": {
     id: "claim-10",
     number: 10,
-    shortTitle: "The Self-Contradiction in Acknowledgements",
+    shortTitle: "Where Does ‘Assistant’ End?",
     category: "policy",
-    verdict: "Internal Contradiction",
+    verdict: "Unexplained Line",
     excerpt:
       "I used Google, Google Scholar, the RSM Library search facility and ChatGTP Plus/GTP-6 for background research. AI was not used for any drafting, structuring, or text generation.",
-    counterHeadline: "AI already co-determined his research—and his hand-typed prose still has typos",
+    counterHeadline: "AI already shapes discovery—drawing the moral wall solely at prose is an unexplained line",
     counterPoints: [
-      "Misselbrook argues LLMs 'should not co-determine our knowledge systems', yet cheerfully uses ChatGPT for background research! Letting an LLM decide which papers, arguments, and framings enter your mind shapes your knowledge system far more subtly than letting it copy-edit your prose.",
-      "Drawing an absolute moral wall at sentence generation while blessing AI-mediated discovery is philosophically arbitrary.",
-      "Even the typo in his own hand-typed disclosure ('ChatGTP Plus/GTP-6') quietly reminds us that human keystrokes are neither infallible nor the true locus of scholarly rigour.",
+      "Misselbrook’s explicit rule is 'AI should be your assistant, not your colleague', so using ChatGPT for background research is consistent with his stated distinction—not a simple contradiction. Yet it creates a sharp, unexplained tension with his warning that LLMs 'should not co-determine our knowledge systems'.",
+      "Letting an LLM decide which papers, framings, and counter-arguments enter your mind shapes your knowledge system at least as profoundly—and far more opaquely—than letting it help draft or polish a Methods section under your direct verification.",
+      "Once a journal permits AI for background research, intellectual sounding boards, spell-checking ('editorial input'), and reference verification, drawing an absolute ethical boundary solely at sentence generation requires a far stronger principled justification than it has been given.",
     ],
     steelmanHeadline: "Transparent disclosure is genuinely admirable",
     steelmanBody:
-      "Misselbrook models good practice by explicitly stating which tools he used and verifying his references directly. That exact model—radical transparency plus human verification—should replace blanket prose bans.",
+      "Misselbrook models good practice by explicitly stating which tools he used and verifying his references directly. That exact model—radical transparency plus human verification—should be the core governance standard.",
     keyStat: {
-      value: "100%",
-      label: "Transparency achieved via honest disclosure—zero AI detectors required",
-      source: "Misselbrook Acknowledgements, BJGP Dec 2026",
+      value: "8% / ~50%",
+      label: "Self-reported AI use in paper writing, with roughly half disclosed",
+      source: "Kwon, Nature 2025 (n > 5,000)",
     },
-    refIds: [2],
+    refIds: [1, 2, 9],
   },
 };
 
@@ -581,53 +667,53 @@ export const MISSELBROOK_EDITORIAL: EditorialParagraph[] = [
 
 export const OBJECTIVE_MODES = {
   legacy: {
-    label: "Protect Legacy Journals & Artisanal Primacy",
+    label: "Integrity via Provenance Rules",
     tagline:
-      "When your implicit objective is preserving the 17th-century journal craft and the aesthetic of hand-typed authorship:",
-    badge: "Status Quo Frame",
+      "When the primary strategy for protecting trust, human voice, and editorial volume is requiring human-written prose:",
+    badge: "Provenance Frame",
     implications: [
       {
         dimension: "Prose & Authorship",
         outcome:
-          "Ban AI-assisted drafting; police manuscripts with commercial AI detectors regardless of empirical accuracy.",
+          "Require authors to write their own prose (while permitting AI as a sounding board, spell-checker, and reference-checker), using detectors alongside editorial judgement.",
       },
       {
         dimension: "Peer Review",
         outcome:
-          "Strike out AI-assisted peer reviews even when blinded journal editors rate them higher with 3× fewer errors.",
+          "Expect human-written reviews and reserve the right to return or strike reviews suspected of AI-generated text, while permitting declared AI tool use.",
       },
       {
         dimension: "Global Equity",
         outcome:
-          "Maintain the ~50% English-writing penalty on non-native researchers and risk 61% false-positive detector flags.",
+          "Acknowledge AI could aid less confident writers, yet maintain a prose-origin rule that still leaves non-native and dyslexic clinicians carrying heavier drafting friction.",
       },
       {
         dimension: "Knowledge Format",
         outcome:
-          "Keep wrapping structured medical discoveries inside static, paywalled/high-APC narrative PDFs.",
+          "Preserve the traditional narrative journal article as the primary record of scholarly voice and clinical debate.",
       },
     ],
   },
   patients: {
     label: "Maximize Patient Health & Scientific Flourishing",
     tagline:
-      "When you work backwards from the actual North Star of medicine—faster, better science and fewer preventable deaths:",
-    badge: "Patient-First Frame",
+      "When you work backwards from the North Star of medicine—faster, verifiable, more inclusive clinical science:",
+    badge: "Verification-First Frame",
     implications: [
       {
         dimension: "Prose & Authorship",
         outcome:
-          "Judge verifiable truth, open data, and human accountability—just as we judge Prime Ministers with speechwriters and trialists with medical writers.",
+          "Judge verifiable truth, open data, transparent disclosure, and named human accountability—applying the same standard as acknowledged medical writers.",
       },
       {
         dimension: "Peer Review",
         outcome:
-          "Combine AI developmental critique and deterministic citation auditing with human editorial judgment on novelty and clinical meaning.",
+          "Combine disclosed AI developmental critique and deterministic citation auditing with human editorial judgment on novelty and clinical meaning.",
       },
       {
         dimension: "Global Equity",
         outcome:
-          "Eliminate Anglophone writing barriers so busy GPs and global researchers publish the ~50% of studies currently lost to desk drawers.",
+          "Reduce Anglophone and disability writing barriers so busy GPs and global researchers publish more audits and negative results currently left in desk drawers.",
       },
       {
         dimension: "Knowledge Format",
@@ -642,53 +728,140 @@ export const COUNTER_EDITORIAL_SECTIONS = [
   {
     heading: null,
     paragraphs: [
-      "This article was conceived, directed, challenged, and verified by a human, with its prose drafted iteratively alongside Gemini 4 Neon. Under the BJGP’s new policy, commercial AI-detection software would flag it for rejection before anyone weighed its argument. That single fact exposes the flaw at the heart of David Misselbrook’s defence of the ban.",
-      "Before deciding whether large language models (LLMs) should help write medical papers, we must answer a prior question: what is the goal? If the goal is protecting the business model of legacy journals or preserving a comforting sense of human literary primacy, then insisting that humans hand-type every sentence makes intuitive sense. If the goal is a flourishing future in which science moves faster and patients live longer, healthier lives, then working backwards from that goal points in the opposite direction.",
+      "This article was conceived, directed, challenged, and verified by a human, with its prose drafted iteratively alongside Gemini 4 Neon. Under the BJGP’s new principle that authors ‘should write their own prose’, this declared, AI-drafted piece would be declined, however well verified. That single fact exposes the flaw at the heart of David Misselbrook’s defence of the policy.",
+      "Before deciding whether large language models (LLMs) should help write medical papers, we must answer a prior question: what is the goal? Both the BJGP—a non-profit RCGP journal publishing these editorials open access under CC BY—and its critics want trustworthy medicine that serves patients. The real disagreement is about means: whether trust is best protected by policing who typed the prose, or by verifying data, citations, and human accountability while removing friction that slows good science.",
     ],
   },
   {
-    heading: "Fighting the last war on hallucinations",
+    heading: "Benchmarks, field reality, and verification",
     paragraphs: [
-      "Misselbrook builds his case on a caricature of LLMs frozen in 2023: opaque calculating machines that ‘hallucinate’ like an unreliable intern you would not trust to send an email unchecked. The risk is real—a 2026 Lancet audit of 2.5 million biomedical papers found fabricated citations jumped twelve-fold between 2023 and early 2026, reaching 1 in 277 papers.",
-      "Yet the intern analogy destroys his own conclusion. In medicine, we do not ban junior colleagues from drafting notes because they require supervision; we verify their work and sign our names. More importantly, policy built around ungrounded chatbots ignores an unmistakable empirical trend. On grounded retrieval-augmented generation (RAG) benchmarks such as Vectara’s leaderboard, hallucination rates fell from 10–20% in late 2023 to 1.8–4.5% by late 2026. Pairing frontier models with live retrieval pushes SimpleQA factual accuracy past 93%, while clinical RAG pipelines have already achieved 0% hallucination across complex radiology consultations. Recent policy evaluations highlight sharp further gains from calibrated abstention—teaching models to say ‘I don’t know’—and runtime verification loops.",
-      "Even if grounded scientific workflows sit near 95–98% fidelity today, error rates have been halving roughly every 12–18 months. Paired with deterministic reference-checking—which the BJGP itself is now deploying using AI, having found zero fabricated citations in its own archive—factual reliability is converging rapidly toward 99.9%+. Banning AI-assisted drafting because early chatbots hallucinated is like banning electronic calculators because a 1970s prototype had a rounding bug.",
+      "One plank of Misselbrook’s case portrays LLMs as opaque calculating machines that ‘hallucinate’ like an unreliable intern you would not trust to send an email unchecked. The real-world risk is undeniable: a 2026 Lancet audit of ~2.5 million biomedical papers found fabricated references jumped more than twelve-fold from 4.0 to 56.9 per 10,000 papers between 2023 and early 2026, with affected papers reaching roughly 1 in 277 (up from 1 in 2,828 in 2023).",
+      "Yet the intern analogy undercuts prohibition. In medicine, we do not ban junior colleagues from drafting notes because they require supervision; we verify their work and sign our names. Meanwhile, grounded workflow capability and unverified author behaviour are two different things. On Vectara’s HHEM leaderboard, best-in-class grounded summarisation rates now sit around ~1–3% (though progress is not monotonic: some reasoning models such as DeepSeek-R1 regressed to 14.3% vs. V3’s 3.9%, and Vectara updated its benchmark dataset in 2025). In radiology, adding RAG to a local LLM (Llama 3.2-11B) reduced hallucinations from 8% to 0/100 synthetic contrast-media vignettes (95% upper CI ~3%). And Kalai et al. (2025) showed hallucinations persist largely because evaluations reward guessing over calibrated abstention (‘I don’t know’).",
+      "Even a 1–3% claim-error rate is unacceptable if unchecked across a 100-claim paper—which is why Topaz’s field data rose while grounded benchmarks improved. The fix is deterministic reference verification and human audit, not banning prose drafting. Notably, an internal BJGP audit of papers published since January 2025 using AI reference-checking found zero fabricated citations—showing such audits are feasible at scale. Banning AI-assisted drafting because unchecked chatbots fabricate citations treats an unverified workflow as if it were the only workflow.",
     ],
   },
   {
-    heading: "Semantics, speechwriters, and accountability",
+    heading: "Medical writers, goal erosion, and where the line falls",
     paragraphs: [
-      "Much of Misselbrook’s philosophical objection rests on semantics and a strawman. Debating whether an LLM possesses ‘understanding in a proper sense’ or Thomas Nagel’s subjective consciousness—whether ‘there is something that it is like’ to be an LLM—answers a question nobody asked. Neither R, nor a microscope, nor the National Library of Medicine’s neural network indexer (MTIX) has qualia. Consciousness is required for moral agency, not for rendering structured data into clear prose.",
-      "Nor is delegating prose drafting akin to academic misconduct. Prime Ministers rely on speechwriters, senior judges rely on clerks, and clinical trialists have long relied on professional medical writers acknowledged under ICMJE guidelines. Nobody calls this fraud, because accountability attaches to the human who puts their name on the claim and answers for every word—not whose fingers struck the keyboard.",
-      "Misselbrook’s own bright line collapses on the page. In his Acknowledgements, he discloses using ChatGPT for background research while forbidding it for drafting. Yet letting an AI filter which literature and framings reach your mind shapes your knowledge system far more subtly than letting it polish a Methods section. Meanwhile, his warning of ‘metacognitive laziness’ leans on an un-peer-reviewed preprint whose crossover arm shrank to 18 participants, while overlooking a 453-person Science trial showing generative AI cut writing time by 40%, raised blind-rated quality by 18%, and shifted human time toward higher-order ideation and editing. Even in the Nature survey he cites, 90% of researchers deemed disclosed AI editing acceptable, and 65% accepted AI first drafts.",
+      "Much of Misselbrook’s philosophical objection rests on semantics and a strawman. Debating whether an LLM possesses ‘understanding in a proper sense’ or Thomas Nagel’s subjective consciousness—whether ‘there is something that it is like’ to be an LLM—answers a question nobody asked. Neither R, nor a microscope, nor the National Library of Medicine’s neural network indexer (MTIX, which has auto-indexed new MEDLINE citations since April 2024) has qualia. Consciousness is required for moral agency, not for rendering structured data into clear prose.",
+      "Nor is disclosed drafting assistance akin to academic misconduct. Unlike political speechwriting, scholarly authorship carries strict truth-claim norms—and ICMJE guidelines accept professional medical writers only when disclosed and accountable under Good Publication Practice, rules tightened after ghostwriting scandals (such as Vioxx and hormone replacement therapy). That poses a clean test: would the BJGP accept a manuscript drafted by an acknowledged human medical writer? If yes, what principled line excludes openly disclosed, human-verified AI drafting?",
+      "Misselbrook’s deepest argument comes from Sylvie Delacroix (Nature 2026): that even ‘helpful’ AI can gradually erode a profession’s capacity to question and redefine its own goals—a concern reinforced by peer-reviewed educational evidence on ‘metacognitive laziness’ (Fan et al., 2025) alongside the smaller un-peer-reviewed EEG preprint he cites (Kosmyna et al., 2025; n=54, n=18 crossover). Even in Noy & Zhang’s 453-person Science trial on short professional writing tasks—which cut time by 40% and raised blind-rated quality by 18%—33% of treated participants submitted ChatGPT’s output unedited. Yet banning prose generation leaves Delacroix’s goal erosion untouched: goal framing happens during background research, sounding-board ideation, and clinical tooling—all permitted by the BJGP. Likewise, Lawson allows AI spell-checkers that ‘offer editorial input’, creating an unpolicable continuum from grammar polish to drafting. Even in the Nature survey Misselbrook cites, researchers were split: ~90% accepted AI editing and ~65% accepted AI first drafts under conditions, while >60% opposed AI-drafted peer review.",
     ],
   },
   {
-    heading: "The invisible ethics of delay and exclusion",
+    heading: "The invisible costs of friction and exclusion",
     paragraphs: [
-      "Medical ethics suffers from severe omission bias: one visible AI error provokes outrage, while the silent catastrophe of slow science passes unremarked. PubMed now exceeds 40 million citations and grows by over a million papers annually. Bench-to-bedside translation averages 17 years, and roughly 85% of biomedical research investment is avoidably wasted—driven heavily by the ~50% of completed trials that go unpublished or inadequately reported. Frontline GPs and clinical teams leave valuable audits and negative results in desk drawers because crafting 3,000 words of journal-ready English takes weeks of unpaid evenings.",
-      "Worse, enforcing ‘write your own prose’ with AI detectors entrenches global inequity. Non-native English speakers already spend ~50% more time writing papers in English and suffer 2.5 times more language-based rejections, while GPT detectors falsely flag an average of 61.2% of their human-written English as AI-generated (versus 5.2% for native speakers). Prohibition does not bring transparency; it punishes global and neurodivergent clinicians while driving honest tool use underground. Meanwhile, where healthcare embraces AI—compressing drug discovery timelines, matching trial patients, and deploying ambient scribes that cut charting time and lower clinician burnout from 51.9% to 38.8%—the gains are measured in human lives and preserved capacity to care.",
+      "Medical ethics often focuses on visible errors of commission while underweighting silent opportunity costs. PubMed exceeds 40 million citations and grows by over a million papers annually. Even while the oft-quoted 17-year bench-to-bedside lag is methodologically contested (Morris et al., 2011) and driven largely by trials, regulation, and implementation rather than typing, roughly 85% of biomedical research investment is estimated to be avoidably wasted—including ~50% of completed studies that go unpublished or inadequately reported. Frontline GPs and clinical teams still leave local audits and negative results in desk drawers because turning data into journal-ready English takes weeks of unpaid evenings.",
+      "Worse, policing prose origin carries real equity costs. As Lawson himself notes, LLMs may help ‘voices who are unfamiliar and less confident’. In a survey of 908 environmental scientists (Amano et al., 2023), lower-proficiency non-native English speakers took up to 51% longer to write papers and suffered up to 2.5 times more language-related rejections, while ~10% of the UK population live with dyslexia (British Dyslexia Association), which can qualify as a disability under the Equality Act 2010. While newer detectors like Pangram outperform 2023-era tools (which falsely flagged 61.2% of TOEFL essays in Liang et al. 2023 and collapsed from 39.5% to 17.4% under paraphrasing in Perkins et al. 2024)—reporting 0/91 TOEFL false positives and leading a 2026 independent audit (Van Vlasselaer et al.)—that audit still cautioned against treating detector scores as standalone proof, and no independent study has validated false-positive rates on edited or AI-translated non-native medical prose. Meanwhile, ambient AI scribes in an uncontrolled 30-day pre/post QI survey (Olson et al., 2025; n=263 completers) coincided with lower self-reported burnout (51.9% to 38.8%), illustrating how documentation tools can free clinician capacity—even though scribing differs from scholarly writing.",
     ],
   },
   {
     heading: "Humans’ true role — and the future of journals",
     paragraphs: [
-      "Rejecting Luddite bans does not mean ignoring genuine risks. Submission spam, epistemic homogenization across a handful of commercial models, and late-stage biological complexity (where 40–50% of drugs still fail clinical efficacy) all demand rigorous governance—not blind hype. Yet banning AI from drafting and peer review collides head-on with emerging evidence. An October 2026 Harvard study comparing AI reviews against 134 paid, hand-picked expert human reviews found blinded former journal editors preferred the AI critique in 87% of cases—and human experts made nearly three times as many factual errors contradicted by the manuscript (15.9% versus 5.5%). While developmental critique differs from final editorial gatekeeping, striking out AI-assisted reviews discards a clear quality gain. The answer is judging verifiable outputs (open data, preregistration, reproducible code, automated citation audits, and transparent disclosure), not policing keyboard purity.",
+      "Rejecting prose-origin rules does not mean ignoring genuine risks. Submission spam, epistemic homogenization across a handful of commercial models, and late-stage biological complexity (where 40–50% of clinical drug candidates fail for lack of efficacy; Sun et al., 2022) all demand rigorous governance—not blind hype. On peer review, the BJGP expects human-written reviews and reserves the right to return or strike reviews suspected of AI-generated text, though declared AI tool use is permitted. Yet an October 2026 Harvard working paper (King & Worthington) in a quantitative social-science pre-submission service (rapidPeer) found 3 blinded former journal editors preferred Claude Opus reviews in 26 of 30 paired judgments (87%), while an AI judge (GPT-5.5) scored all 134 paid human reviews across 124 manuscripts and found fewer manuscript-contradicted claims in AI reviews (5.5% versus 15.9%). While pre-submission developmental critique differs from clinical journal gatekeeping, discouraging AI-assisted review risks forfeiting a genuine quality aid. The answer is judging verifiable outputs (open data, preregistration, reproducible code, automated citation audits, and transparent disclosure), not policing keyboard purity.",
       "Humans retain an irreplaceable role in science, just not where Misselbrook looks for it. Our unique contribution is not laboriously typing IMRaD boilerplate. It is moral and fiduciary accountability; noticing clinical anomalies in consultation rooms; choosing which human suffering matters; weighing messy value trade-offs; designing experiments; and applying adversarial scepticism to every machine output.",
-      "Finally, defending hand-typed prose defends a 17th-century container. Academic publishing remains a bizarre closed-door ecosystem in which publicly funded scientists do the work and peer review for free, only for commercial oligopolies to charge up to $10,400–$12,850 in publishing fees at 35–38% operating margins to lock knowledge inside static PDFs. Even non-profit journals like the BJGP sit inside that narrative bottleneck. Inevitably, scientific publishing must evolve toward open, structured, machine-verifiable living evidence—rendered on demand into clear summaries for clinicians and patients in every language.",
-      "Slowing down scientific communication to protect an artisanal feeling of human authorship is not the ethically cautious choice; it carries an uncounted cost in delayed care and unnecessary deaths. We want verified truth, accountable clinicians, and every safe tool that accelerates better health. No gatekeeping please — patients are waiting.",
+      "Finally, defending hand-typed prose defends a 17th-century container. While the BJGP itself is a non-profit RCGP journal publishing open-access CC BY editorials, the broader commercial publishing ecosystem still has publicly funded scientists doing research and peer review for free while major publishers charge up to $10,400–$12,850 in Gold OA fees at 35–38% operating margins to lock knowledge inside static PDFs. Even non-profit journals sit inside that narrative bottleneck. Scientific publishing should evolve toward open, structured, machine-verifiable living evidence—rendered on demand into clear summaries for clinicians and patients in every language.",
+      "Slowing down scientific communication to protect an artisanal feeling of human authorship is not the ethically cautious choice; it carries real opportunity costs—slower write-up of clinical audits, negative results, and global voices—that the policy does not weigh. We want verified truth, accountable clinicians, and every safe tool that accelerates better health. No gatekeeping please — patients are waiting.",
     ],
+  },
+];
+
+export const ADDITIONAL_ARGUMENTS = [
+  {
+    id: "detectors",
+    tag: "Enforcement Paradox",
+    title: "Detector limits, evasion asymmetry & unvalidated NNES edits",
+    summary:
+      "2023-era audits (Weber-Wulff et al. 2023, 14 tools; Perkins et al. 2024: 39.5% → 17.4% under paraphrasing; Liang et al. 2023: 61.2% TOEFL FPR) exposed severe fragility. Newer detectors like Pangram report far lower clean-text FPR (0.0041–0.02%; 0/91 on TOEFL) and led Van Vlasselaer et al. (2026)—yet that 2026 study still warned algorithmic scores must never serve as standalone proof. Even with Lawson’s GDPR/no-training assurance, no independent audit has validated false-positive rates on edited or AI-translated non-native medical prose, and determined bad actors can still iterate past detectors.",
+    refs: [1, 13, 16, 17, 22],
+  },
+  {
+    id: "disability",
+    tag: "Disability Justice",
+    title: "Accessibility for dyslexic, neurodivergent, and disabled clinicians",
+    summary:
+      "Beyond non-native English speakers, an estimated ~10% of the UK population live with dyslexia (British Dyslexia Association), which can qualify as a disability under the UK Equality Act 2010, alongside ADHD and visual or motor impairments. Treating unassisted literary fluency as the entrance exam to medical publishing quietly shuts out frontline clinicians whose diagnostic insight far exceeds their copy-editing speed.",
+    refs: [23],
+  },
+  {
+    id: "genetic-fallacy",
+    tag: "Philosophy of Science",
+    title: "Distinguishing plagiarism from disclosed tool use",
+    summary:
+      "Journals rightly reject plagiarised or fabricated papers even when individual statements are true, because authorship norms govern honesty and intellectual credit—not just factual truth. But disclosed tool use under an author’s own direction is not copying someone else’s work. Once accountability and data provenance are transparent, rejecting a verified argument solely because an LLM helped shape its prose falls into a genetic fallacy and runs counter to Nullius in verba.",
+    refs: [2],
+  },
+  {
+    id: "reporting-rigour",
+    tag: "Clinical Quality",
+    title: "Enforcing CONSORT, STROBE & PRISMA reporting completeness",
+    summary:
+      "Roughly half of published human-written clinical studies omit essential methodological details—blinding, attrition, exact confidence intervals, or adverse events (Chalmers & Glasziou 2009). Structured AI drafting checklists can raise baseline reporting rigour and automatically generate accessible plain-English patient summaries for every study.",
+    refs: [11],
+  },
+  {
+    id: "dictation",
+    tag: "Line-Drawing Problem",
+    title: "The unpolicable continuum from spell-check to drafting",
+    summary:
+      "Lawson explicitly permits AI as an intellectual sounding board and notes that modern AI spell-checkers ‘offer editorial input’. That creates a continuous spectrum from spell-check → grammar polish → non-native translation → paragraph restructuring → first draft. Where exactly does permitted editorial input end and forbidden AI prose begin—and can any detector reliably police that boundary?",
+    refs: [1, 2],
+  },
+  {
+    id: "synthesis",
+    tag: "Cross-Specialty Discovery",
+    title: "Unlocking ‘undiscovered public knowledge’ across silos",
+    summary:
+      "Major clinical breakthroughs increasingly sit between specialties—immunology, cardiology, psychiatry, and primary care in multimorbidity. No human GP has hours in a lifetime to read 100,000 cross-disciplinary papers. AI is not merely a typist; it is a practical instrument for bridging Don Swanson’s ‘undiscovered public knowledge’.",
+    refs: [10, 19],
   },
 ];
 
 export const RISK_NUANCES = [
   {
+    risk: "Delacroix’s Goal Erosion & Metacognitive Laziness",
+    reality:
+      "Delacroix (Nature 2026) warns that helpful AI can gradually narrow how a profession questions its own goals, while Fan et al. (BJET 2025) document ‘metacognitive laziness’ and Noy & Zhang (2023) saw 33% submit AI output unedited.",
+    whyBanFails:
+      "Goal framing happens during literature search, clinical decision support, and brainstorming—all permitted by BJGP. Banning prose generation leaves the core mechanism untouched.",
+    realFix:
+      "Train clinicians in adversarial appraisal, mandate active human verification of claims, and sustain diverse models and open professional debate.",
+  },
+  {
+    risk: "Genre Split — When Writing Really Is Thinking",
+    reality:
+      "A genuine concession to Misselbrook: in empirical research (RCTs, audits, cohorts), truth lives in the protocol, data, and analysis—prose is a transport layer. In personal narrative medicine or philosophical essays, wrestling with sentences can genuinely be where the thinking happens.",
+    whyBanFails:
+      "Imposing one prose-origin rule across both CONSORT trial reports and reflective essays confuses creative expression with scientific reporting.",
+    realFix:
+      "Differentiate policy by genre: allow transparent AI drafting for empirical reporting while optionally reserving personal-essay columns for unassisted human voice.",
+  },
+  {
+    risk: "Recursive Model Collapse & Corpus Pollution (Nature 2024)",
+    reality:
+      "Shumailov et al. (Nature 2024) showed, under recursive training without fresh human data, that tail-distribution information decays (‘model collapse’), risking subtle blind spots on rare clinical presentations.",
+    whyBanFails:
+      "Restricting AI-assisted prose in a handful of journals will not stop synthetic text across the open web, and doesn’t preserve primary empirical observations.",
+    realFix:
+      "Mandate open raw human datasets, preregistered protocols, and cryptographic provenance metadata so future models train on primary reality—not derivative prose.",
+  },
+  {
+    risk: "The Writing / Reading Asymmetry (Volume Flood)",
+    reality:
+      "Lowering the cost of drafting without upgrading curation risks drowning busy clinicians in passable-but-redundant papers.",
+    whyBanFails:
+      "Trying to solve information overload by keeping writing artificially painful penalises good clinicians alongside spammers.",
+    realFix:
+      "Upgrade journals from prose bottlenecks into structured, continuously synthesized living evidence layers and AI-assisted triage.",
+  },
+  {
     risk: "Hallucinated Citations & Subtle Drift",
     reality:
-      "Topaz et al. (Lancet 2026) documented a 12× surge in fabricated references to 1 in 277 biomedical papers.",
+      "Topaz et al. (Lancet 2026) documented fabricated references rising >12× from 4.0 to 56.9 per 10,000 papers, with ~1 in 277 biomedical papers affected by early 2026.",
     whyBanFails:
-      "Human citation errors predate AI, and light paraphrasing trivially defeats AI-text detectors.",
+      "Human citation errors predate AI, and determined actors can evade detectors via paraphrasing (Perkins 2024).",
     realFix:
-      "Deterministic DOI/reference verification at submission (which BJGP itself is deploying with AI) + RAG grounding.",
+      "Deterministic DOI/reference verification at submission (which BJGP’s post-Jan 2025 audit shows is feasible at scale) + RAG grounding and calibrated abstention (Kalai et al. 2025).",
   },
   {
     risk: "Submission Floods & Paper Mills",
@@ -704,27 +877,18 @@ export const RISK_NUANCES = [
     reality:
       "Funneling global research through 3–4 Western commercial LLMs could smooth away heterodox ideas and regional perspectives.",
     whyBanFails:
-      "A blanket English prose ban excludes non-native researchers far more severely than AI homogenizes them.",
+      "An English prose-origin rule excludes non-native researchers far more severely than AI homogenizes them.",
     realFix:
       "Support diverse open-weight models, multilingual publishing, and editorial evaluation of conceptual novelty.",
   },
   {
     risk: "Late-Stage Biological Reality",
     reality:
-      "AI has not repealed human biology: 40–50% of drugs still fail clinical efficacy in Phase II/III (average asset cost >$2.6B).",
+      "AI has not repealed human biology: 40–50% of clinical drug candidates still fail for lack of efficacy (Sun et al., Acta Pharm Sin B 2022), with capitalized R&D costs estimated at ~$2.6B per approved drug including failures (DiMasi et al., J Health Econ 2016).",
     whyBanFails:
-      "Hype and Luddism are mirror errors; slowing scientific reporting does nothing to solve biological attrition.",
+      "Hype and prose restrictions are mirror errors; slowing scientific reporting does nothing to solve biological attrition.",
     realFix:
-      "Pair upstream AI speed with rigorous empirical clinical validation (FDA/EMA 2026 Good AI Practice principles).",
-  },
-  {
-    risk: "Trainee Deskilling & Automation Bias",
-    reality:
-      "Over-reliance without training can weaken critical appraisal, as documented in aviation and diagnostic CADe.",
-    whyBanFails:
-      "Banning tools from journals doesn't fix medical training—just as engineering didn't ban calculators from papers.",
-    realFix:
-      "Redesign medical education around adversarial verification, experimental design, and auditing AI outputs.",
+      "Pair upstream AI speed with rigorous empirical clinical validation (FDA/EMA Guiding Principles of Good AI Practice in Drug Development, Jan 2026).",
   },
 ];
 
@@ -753,24 +917,24 @@ export const HUMAN_ROLES = [
 
 export const AI_ROLES = [
   {
-    title: "Synthesizing 40M+ Papers Instantly",
+    title: "Searching and Summarising Literature at Scale",
     detail:
-      "Scanning cross-disciplinary literature, spotting contradictions, and keeping living evidence current beyond human reading speed.",
+      "Scanning cross-disciplinary literature, spotting contradictions, and helping keep living evidence current beyond human reading speed.",
   },
   {
     title: "Rescuing the Unpublished 50%",
     detail:
-      "Turning busy clinicians' structured audit notes, negative trials, and tables into clear, CONSORT/STROBE-compliant manuscripts.",
+      "Turning busy clinicians’ structured audit notes, negative trials, and tables into clear, CONSORT/STROBE-compliant manuscripts.",
   },
   {
-    title: "Deterministic Verification & Peer Critique",
+    title: "Deterministic Verification & Developmental Critique",
     detail:
-      "Auditing every citation, checking statistical consistency, and providing developmental peer critique with 3× fewer factual errors.",
+      "Auditing every citation, checking statistical consistency, and providing developmental peer critique (5.5% vs. 15.9% manuscript-contradicted claims in one Harvard working paper).",
   },
   {
     title: "Universal Translation & Accessibility",
     detail:
-      "Eliminating the 50% Anglophone writing tax and rendering verified evidence into plain language for patients in every tongue.",
+      "Reducing the Anglophone writing burden and rendering verified evidence into plain language for patients across languages.",
   },
 ];
 
@@ -778,7 +942,7 @@ export const PUBLISHING_COMPARISON = [
   {
     dimension: "Economic Model",
     legacy:
-      "Publicly funded scientists research, write, and peer-review for free; oligopolies charge up to $10,400–$12,850 APCs at 35–38% operating margins.",
+      "While non-profit journals like BJGP publish CC BY editorials, across commercial publishing publicly funded scientists research, write, and review for free while major publishers charge up to $10,400–$12,850 Gold OA fees at 35–38% operating margins.",
     future:
       "Open, publicly funded or low-cost diamond infrastructure where computation and verification cost pennies per paper.",
   },
@@ -792,14 +956,14 @@ export const PUBLISHING_COMPARISON = [
   {
     dimension: "Quality Assurance",
     legacy:
-      "Two unpaid, overworked volunteers spending months checking prose—while 15.9% of even elite paid human review claims contradict the paper.",
+      "Two unpaid, overworked volunteers spending months checking prose—and even in a pre-submission study of paid social-science experts (King & Worthington 2026), 15.9% of checked claims contradicted the manuscript.",
     future:
       "Continuous post-publication review: instant AI statistical, citation, and methodological audits paired with human judgment on clinical meaning.",
   },
   {
     dimension: "Language & Reach",
     legacy:
-      "Idiomatic British/American English gatekeeping that rejects non-native scientists 2.5× more often and locks patients out of medical findings.",
+      "Idiomatic British/American English gatekeeping under which lower-proficiency non-native scientists report up to 2.5× more language rejections and patients remain locked out of medical findings.",
     future:
       "Publish verified structured findings once; render accurate, calibrated summaries on demand for specialists, GPs, and patients in any language.",
   },

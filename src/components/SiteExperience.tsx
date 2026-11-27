@@ -17,6 +17,7 @@ import {
 import {
   OBJECTIVE_MODES,
   COUNTER_EDITORIAL_SECTIONS,
+  ADDITIONAL_ARGUMENTS,
   RISK_NUANCES,
   HUMAN_ROLES,
   AI_ROLES,
@@ -75,7 +76,7 @@ export function SiteExperience() {
               title="View full human-AI disclosure & COI"
             >
               <ShieldAlert className="w-3.5 h-3.5" />
-              BJGP Detector: Auto-Reject
+              BJGP policy: Declined (declared AI prose)
             </button>
             <a
               href="/Why_AI_Should_Help_Write_for_Academic_Journals.pdf"
@@ -110,13 +111,16 @@ export function SiteExperience() {
 
             <p className="mt-5 text-lg sm:text-xl text-[#2d363c] leading-relaxed max-w-3xl font-light">
               An interactive marginalia critique of David Misselbrook’s December 2026{" "}
-              <em>BJGP</em> editorial—arguing that banning AI prose fights yesterday’s war, entrenches global inequity, and slows the science patients need.
+              <em>BJGP</em> editorial—arguing that banning AI prose misreads where the risk lies, entrenches global inequity, and slows the science patients need.
             </p>
 
             <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-[#526069] border-y border-[#e2d9d0] py-3.5">
               <span>
                 <strong className="text-[#1b2024] font-semibold">J Coates</strong> &amp;{" "}
-                <strong className="text-[#1b2024] font-semibold">Gemini 4 Neon</strong>
+                <strong className="text-[#1b2024] font-semibold">Gemini 4 Neon</strong>{" "}
+                <span className="text-xs text-[#6e7b84]">
+                  (byline as deliberate transparency test, not an ICMJE authorship claim; J Coates is sole accountable human signatory)
+                </span>
               </span>
               <span className="font-mono text-xs text-[#707e87]">
                 27 November 2026 · Independent Counter-Editorial
@@ -161,7 +165,7 @@ export function SiteExperience() {
                       : "text-[#4c5a63] hover:text-[#1b2024]"
                   }`}
                 >
-                  Goal A: Patient Health &amp; Better Science
+                  Goal A: Patient Health &amp; Verification
                 </button>
                 <button
                   onClick={() => setGoalMode("legacy")}
@@ -171,7 +175,7 @@ export function SiteExperience() {
                       : "text-[#4c5a63] hover:text-[#1b2024]"
                   }`}
                 >
-                  Goal B: Legacy Journals &amp; Artisanal Prose
+                  Goal B: Integrity via Provenance Rules
                 </button>
               </div>
             </div>
@@ -209,8 +213,49 @@ export function SiteExperience() {
       {/* SECTION 1: INTERACTIVE ANNOTATED EDITORIAL WITH MARGINALIA */}
       <AnnotatedEditorial />
 
-      {/* SECTION 2: FOUR EMPIRICAL CHARTS */}
+      {/* SECTION 2: SIX EMPIRICAL CHARTS */}
       <EvidenceCharts />
+
+      {/* SECTION 2B: SIX ADDITIONAL WELL-FOUNDED CRITIQUES */}
+      <section className="py-14 sm:py-16 border-t border-[#e5ddd5] bg-[#faf7f3]">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="max-w-3xl mb-9">
+            <div className="font-mono text-xs uppercase tracking-widest text-[#d85d4e] font-semibold mb-2">
+              Deeper Arguments Beyond the Editorial
+            </div>
+            <h2 className="font-serif text-3xl font-medium tracking-tight text-[#1b2024]">
+              Six more reasons prose-origin rules miss the mark
+            </h2>
+            <p className="mt-2 text-[15px] text-[#526069] leading-relaxed">
+              From disability justice and the spell-check-to-drafting continuum to distinguishing plagiarism from disclosed tool use and cross-specialty synthesis, the case against prose-origin rules runs deeper than productivity alone.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+            {ADDITIONAL_ARGUMENTS.map((arg) => (
+              <div
+                key={arg.id}
+                className="bg-white rounded-2xl border border-[#e5ddd5] p-6 shadow-xs hover:border-[#d85d4e]/50 transition-colors flex flex-col justify-between"
+              >
+                <div>
+                  <span className="inline-block font-mono text-[10px] uppercase tracking-wider font-bold px-2.5 py-0.5 rounded-full bg-[#f6e8e4] text-[#b84234] mb-3">
+                    {arg.tag}
+                  </span>
+                  <h3 className="font-serif text-lg font-medium text-[#1b2024] leading-snug mb-2">
+                    {arg.title}
+                  </h3>
+                  <p className="text-xs sm:text-[13px] text-[#4a5760] leading-relaxed">
+                    {arg.summary}
+                  </p>
+                </div>
+                <div className="mt-4 pt-3 border-t border-[#f0e9e1] font-mono text-[11px] text-[#707e87]">
+                  Refs: {arg.refs.map((r) => `[${r}]`).join(" ")}
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
 
       {/* SECTION 3: FULL COUNTER-EDITORIAL + DIVISION OF LABOUR + HONEST RISKS */}
       <section
@@ -331,7 +376,7 @@ export function SiteExperience() {
                   Real risks require real governance — not bans
                 </h3>
                 <p className="text-xs text-[#526069] mb-4 leading-relaxed">
-                  Rejecting Luddism does not mean naïve techno-utopianism. Click each genuine failure mode to see why prose bans miss the mark and what actually works:
+                  Rejecting prose-origin rules does not mean naïve techno-utopianism. Click each genuine failure mode to see why prose restrictions miss the mark and what actually works:
                 </p>
 
                 <div className="divide-y divide-[#ece5dd] border-t border-[#ece5dd]">
@@ -391,7 +436,7 @@ export function SiteExperience() {
               The closed-door journal ecosystem is inevitably changing
             </h2>
             <p className="mt-3 text-sm sm:text-base text-white/75 leading-relaxed">
-              Today, publicly funded researchers do the science and peer review for free, while commercial oligopolies extract 35–38% profit margins and up to $12,850 per article to lock human knowledge in static PDFs. Defending hand-typed prose defends a 17th-century container while scientific communication moves on.
+              While the <em>BJGP</em> itself is a non-profit RCGP journal publishing open-access CC BY editorials, across commercial publishing publicly funded researchers still do the science and peer review for free while major publishers extract 35–38% profit margins and up to $12,850 per article to lock knowledge inside static PDFs. Defending hand-typed prose defends a 17th-century container while scientific communication moves on.
             </p>
           </div>
 
@@ -428,10 +473,10 @@ export function SiteExperience() {
       <footer id="references" className="scroll-mt-20 py-14 bg-[#faf7f3] border-t border-[#e5ddd5]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10">
-            {/* 15 Verified References */}
+            {/* References */}
             <div className="lg:col-span-8">
               <h2 className="font-serif text-2xl font-medium text-[#1b2024] mb-5">
-                Verified References (15 Primary Sources)
+                References ({REFERENCES.length} Sources)
               </h2>
               <ol className="space-y-2.5 text-xs sm:text-[13px] text-[#3a464e] leading-relaxed">
                 {REFERENCES.map((ref) => (
@@ -464,7 +509,7 @@ export function SiteExperience() {
                   <div className="font-bold text-sm text-[#1b2024]">J Coates &amp; Gemini 4 Neon</div>
                   <p className="mt-1 text-[#4a3e3c]">
                     Independent interactive counter-editorial responding to Misselbrook D,{" "}
-                    <em>Br J Gen Pract</em> 2026; 76(773): 534–535.
+                    <em>Br J Gen Pract</em> 2026; 76(773): 534–535. Gemini 4 Neon is listed in the byline as a deliberate test of transparency norms—not an ICMJE authorship claim; J Coates is the sole accountable human signatory.
                   </p>
                 </div>
 
@@ -473,8 +518,7 @@ export function SiteExperience() {
                     Competing Interests
                   </div>
                   <p className="mt-1">
-                    <strong>J Coates</strong> researches AI governance at Google DeepMind (views expressed here are strictly personal, not institutional).{" "}
-                    <strong>Gemini 4 Neon</strong> is a Google DeepMind model with an obvious structural interest in not being dismissed as ‘slop’.
+                    J Coates researches AI governance at Google DeepMind, writing in a personal capacity. Google DeepMind develops Gemini; it did not review or fund this piece.
                   </p>
                 </div>
 
@@ -483,12 +527,12 @@ export function SiteExperience() {
                     Provenance &amp; Process
                   </div>
                   <p className="mt-1">
-                    Conceived, challenged, directed, and signed by J Coates; primary literature audited and prose/code built iteratively with Gemini 4 Neon. Freely shareable under CC BY 4.0—zero paywalls, zero $12,850 fees.
+                    Conceived, challenged, directed, and signed by J Coates; primary literature retrieved and prose/code drafted iteratively with Gemini 4 Neon. Freely shareable under CC BY 4.0 (note: <em>BJGP</em> itself is a non-profit RCGP journal publishing editorials CC BY).
                   </p>
                 </div>
 
                 <div className="pt-3 border-t border-[#dfb7b0] text-[11px] text-[#5e4a47]">
-                  <strong>Disclaimer:</strong> Styled in editorial homage to the <em>BJGP</em>; not an official publication of the Royal College of General Practitioners. Original editorial text reproduced under CC BY 4.0 with full attribution.
+                  <strong>Disclaimer:</strong> Styled in editorial homage to the <em>BJGP</em>; not an official publication of the Royal College of General Practitioners. Original editorial text reproduced under CC BY 4.0 with full attribution (highlights and annotations added).
                 </div>
               </div>
             </div>
@@ -521,18 +565,18 @@ export function SiteExperience() {
             </div>
             <div className="p-6 space-y-4 text-sm text-[#2d363c] leading-relaxed">
               <p>
-                Under the <em>BJGP</em>’s December 2026 AI-detection policy, this interactive response and its accompanying PDF would be flagged and rejected on sight—before any editor evaluated whether its claims or citations are true.
+                Under the <em>BJGP</em>’s December 2026 principle that authors “should write their own prose” (enforced with detectors alongside editorial judgement), this openly declared AI-drafted response and its accompanying PDF would be declined—however well verified.
               </p>
               <div className="p-4 rounded-xl bg-[#f6e8e4] border border-[#e5c4bc] text-xs space-y-2">
                 <p>
-                  <strong>Human Signatory &amp; Direction:</strong> J Coates (AI governance researcher at Google DeepMind, writing in a personal capacity) conceived the thesis, set the goal-alignment framing, supplied key arguments (speechwriter accountability, hallucination trajectory, Harvard peer-review evidence, journal reform), and accepts full accountability for every claim.
+                  <strong>Sole Accountable Human Signatory:</strong> J Coates researches AI governance at Google DeepMind, writing in a personal capacity. Google DeepMind develops Gemini; it did not review or fund this piece. J Coates conceived the thesis, directed the argument, and takes full responsibility for every claim.
                 </p>
                 <p>
-                  <strong>AI Collaborator:</strong> Gemini 4 Neon retrieved primary studies, audited every reference against primary sources, drafted prose iteratively under human direction, and built this web application.
+                  <strong>AI Collaborator (Not an ICMJE Author):</strong> Gemini 4 Neon is named in the byline as a deliberate test of transparency norms—not an ICMJE authorship claim. It assisted in retrieving literature, drafting prose iteratively under human direction, and building this web application.
                 </p>
               </div>
               <p className="text-xs text-[#526069]">
-                If you found the arguments substantive and the citations accurate, ask yourself: did the absence of human keystrokes on every word make the reasoning ‘slop’?
+                If you found the arguments substantive and the citations accurate, ask yourself: should a journal decline verified reasoning solely because an AI helped shape the prose?
               </p>
             </div>
           </div>

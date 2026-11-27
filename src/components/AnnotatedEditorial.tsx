@@ -90,7 +90,7 @@ export function AnnotatedEditorial() {
               >
                 December 2026 <em>BJGP</em> editorial
               </a>{" "}
-              (reproduced under CC BY 4.0) to inspect the strongest data-backed counter-argument alongside a fair steelman of his position.
+              (reproduced under CC BY 4.0, highlights and annotations added) to inspect the strongest data-backed counter-argument alongside a fair steelman of his position.
             </p>
           </div>
 
@@ -211,7 +211,7 @@ export function AnnotatedEditorial() {
                   >
                     CC BY 4.0
                   </a>
-                  .
+                  ; highlights and marginalia annotations added.
                 </span>
                 <a
                   href="/misselbrook_bjgp_2026.pdf"
